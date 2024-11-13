@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Activity.SampleDetailsActivity">
+
+
+
+    <LinearLayout
+        android:id="@+id/panel_SpeciesIdentificationDetails"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="16dp"
+
+        android:layout_alignParentEnd="true"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_gravity="center"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentEnd="true"
+            android:layout_margin="8dp">
+
+            <Switch
+                android:id="@+id/upload_switch_SpeciesIdentificationDetails"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="数据上传"
+                android:checked="false"
+                tools:ignore="UseSwitchCompatOrMaterialXml" />
+
+            <TextView
+                android:id="@+id/upload_count_text_SpeciesIdentificationDetails"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="上传次数: 0"
+                android:layout_marginStart="8dp" />
+        </LinearLayout>
+
+
+        <TextView
+            android:id="@+id/item_info_SpeciesIdentificationDetails"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Item 信息"
+            android:textSize="18sp"
+            android:visibility="invisible"/>
+
+
+
+        <RadioGroup
+            android:id="@+id/radio_group_SpeciesIdentificationDetails"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="16dp">
+
+            <RadioButton
+                android:id="@+id/rb_Species_SpeciesIdentificationDetails"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="种类鉴别"
+                android:checked="true"/>
+
+        </RadioGroup>
+
+
+        <Button
+            android:id="@+id/btn1_SpeciesIdentificationDetails"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/button_selector"
+            android:textColor="@color/white"
+            android:text="开始鉴别"
+            android:layout_marginTop="16dp"
+            android:enabled="false"/>
+
+        <Button
+            android:id="@+id/btn2_SpeciesIdentificationDetails"
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            android:background="@drawable/button_selector"
+            android:textColor="@color/white"
+            android:text="录入监测值"
+            android:layout_marginTop="16dp"
+            android:enabled="false"/>
+
+        <ProgressBar
+            android:id="@+id/SampleDetails_progressBar_SpeciesIdentificationDetails"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:progressDrawable="@drawable/progressbar_style"
+            android:layout_gravity="center"
+            android:max="20"
+            style="?android:attr/progressBarStyleHorizontal" />
+
+        <TextView
+            android:id="@+id/TextView_show_progress_SpeciesIdentificationDetails"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:layout_gravity="center"
+            android:text="显示进度"
+            android:textColor="@color/black"/>
+
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_gravity="center"
+            android:layout_marginTop="16dp">
+
+            <com.github.mikephil.charting.charts.LineChart
+                android:id="@+id/line_chart_SpeciesIdentificationDetails"
+                android:layout_width="180dp"
+                android:layout_height="180dp"
+                android:layout_marginTop="10dp"/>
+
+            <com.github.mikephil.charting.charts.LineChart
+                android:id="@+id/line_chart_sample_SpeciesIdentificationDetails"
+                android:layout_width="180dp"
+                android:layout_height="180dp"
+                android:layout_marginTop="10dp"/>
+        </LinearLayout>
+
+        <SurfaceView
+            android:id="@+id/preview_surface_SpeciesIdentificationDetails"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="16dp"/>
+    </LinearLayout>
+
+</RelativeLayout>

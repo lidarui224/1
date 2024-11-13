@@ -1,0 +1,19 @@
+@echo off
+"E:\\Android\\Android_SDK\\cmake\\3.22.1\\bin\\cmake.exe" ^
+  "-HE:\\Android\\Android_Project\\WaterMonitor\\opencv453\\libcxx_helper" ^
+  "-DCMAKE_SYSTEM_NAME=Android" ^
+  "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON" ^
+  "-DCMAKE_SYSTEM_VERSION=24" ^
+  "-DANDROID_PLATFORM=android-24" ^
+  "-DANDROID_ABI=x86" ^
+  "-DCMAKE_ANDROID_ARCH_ABI=x86" ^
+  "-DANDROID_NDK=E:\\Android\\Android_SDK\\ndk\\23.1.7779620" ^
+  "-DCMAKE_ANDROID_NDK=E:\\Android\\Android_SDK\\ndk\\23.1.7779620" ^
+  "-DCMAKE_TOOLCHAIN_FILE=E:\\Android\\Android_SDK\\ndk\\23.1.7779620\\build\\cmake\\android.toolchain.cmake" ^
+  "-DCMAKE_MAKE_PROGRAM=E:\\Android\\Android_SDK\\cmake\\3.22.1\\bin\\ninja.exe" ^
+  "-DCMAKE_LIBRARY_OUTPUT_DIRECTORY=E:\\Android\\Android_Project\\WaterMonitor\\opencv453\\build\\intermediates\\cxx\\RelWithDebInfo\\6x6p1j2y\\obj\\x86" ^
+  "-DCMAKE_RUNTIME_OUTPUT_DIRECTORY=E:\\Android\\Android_Project\\WaterMonitor\\opencv453\\build\\intermediates\\cxx\\RelWithDebInfo\\6x6p1j2y\\obj\\x86" ^
+  "-DCMAKE_BUILD_TYPE=RelWithDebInfo" ^
+  "-BE:\\Android\\Android_Project\\WaterMonitor\\opencv453\\.cxx\\RelWithDebInfo\\6x6p1j2y\\x86" ^
+  -GNinja ^
+  "-DANDROID_STL=c++_shared"

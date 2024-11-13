@@ -1,0 +1,100 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 1,
+    "identityHash": "40081aa6c08a5ad16b6b90b0d1a05354",
+    "entities": [
+      {
+        "tableName": "item_table",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `name` TEXT, `totalPhosphorus` REAL NOT NULL, `ammoniaNitrogen` REAL NOT NULL, `potassiumPermanganate` REAL NOT NULL, `referenceTotalPhosphorus` REAL NOT NULL, `referenceAmmoniaNitrogen` REAL NOT NULL, `referencePotassiumPermanganate` REAL NOT NULL, `TotalPhosphorus_spec` TEXT, `AmmoniaNitrogen_spec` TEXT, `PotassiumPermanganate_spec` TEXT, `time` INTEGER NOT NULL)",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "name",
+            "columnName": "name",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "totalPhosphorus",
+            "columnName": "totalPhosphorus",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "ammoniaNitrogen",
+            "columnName": "ammoniaNitrogen",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "potassiumPermanganate",
+            "columnName": "potassiumPermanganate",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "referenceTotalPhosphorus",
+            "columnName": "referenceTotalPhosphorus",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "referenceAmmoniaNitrogen",
+            "columnName": "referenceAmmoniaNitrogen",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "referencePotassiumPermanganate",
+            "columnName": "referencePotassiumPermanganate",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "TotalPhosphorus_spec",
+            "columnName": "TotalPhosphorus_spec",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "AmmoniaNitrogen_spec",
+            "columnName": "AmmoniaNitrogen_spec",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "PotassiumPermanganate_spec",
+            "columnName": "PotassiumPermanganate_spec",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "time",
+            "columnName": "time",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "columnNames": [
+            "id"
+          ],
+          "autoGenerate": true
+        },
+        "indices": [],
+        "foreignKeys": []
+      }
+    ],
+    "views": [],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '40081aa6c08a5ad16b6b90b0d1a05354')"
+    ]
+  }
+}
