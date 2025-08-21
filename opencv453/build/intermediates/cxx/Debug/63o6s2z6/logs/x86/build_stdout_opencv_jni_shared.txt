@@ -1,2 +1,2 @@
-ninja: Entering directory `E:\Android\Android_Project\WaterMonitor\opencv453\.cxx\Debug\63o6s2z6\x86'
+ninja: Entering directory `D:\AndroidPrograms\WaterMonitor\opencv453\.cxx\Debug\63o6s2z6\x86'
 ninja: no work to do.

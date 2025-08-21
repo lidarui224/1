@@ -30,7 +30,7 @@
                 android:id="@+id/upload_switch_SpeciesIdentificationDetails"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="数据上传"
+                android:text="@string/data_upload"
                 android:checked="false"
                 tools:ignore="UseSwitchCompatOrMaterialXml" />
 
@@ -38,7 +38,7 @@
                 android:id="@+id/upload_count_text_SpeciesIdentificationDetails"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="上传次数: 0"
+                android:text="@string/Number_of_uploads"
                 android:layout_marginStart="8dp" />
         </LinearLayout>
 
@@ -47,7 +47,7 @@
             android:id="@+id/item_info_SpeciesIdentificationDetails"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Item 信息"
+            android:text="@string/Item_info"
             android:textSize="18sp"
             android:visibility="invisible"/>
 
@@ -65,7 +65,7 @@
                 android:id="@+id/rb_Species_SpeciesIdentificationDetails"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="种类鉴别"
+                android:text="@string/permanganate"
                 android:checked="true"/>
 
         </RadioGroup>
@@ -77,7 +77,7 @@
             android:layout_height="wrap_content"
             android:background="@drawable/button_selector"
             android:textColor="@color/white"
-            android:text="开始鉴别"
+            android:text="@string/begin_identification"
             android:layout_marginTop="16dp"
             android:enabled="false"/>
 
@@ -86,10 +86,10 @@
 
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:visibility="gone"
+            android:visibility="visible"
             android:background="@drawable/button_selector"
             android:textColor="@color/white"
-            android:text="录入监测值"
+            android:text="@string/enter_monitoring_values"
             android:layout_marginTop="16dp"
             android:enabled="false"/>
 
@@ -99,8 +99,20 @@
             android:layout_height="wrap_content"
             android:progressDrawable="@drawable/progressbar_style"
             android:layout_gravity="center"
-            android:max="20"
+            android:max="10"
             style="?android:attr/progressBarStyleHorizontal" />
+
+        <ProgressBar
+            android:id="@+id/circular_progress_bar_SpeciesIdentificationDetails"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_centerInParent="true"
+            android:indeterminate="false"
+            android:max="100"
+            android:progress="0"
+            android:visibility="gone"
+            android:progressDrawable="@drawable/circular_progress_bar"/>
 
         <TextView
             android:id="@+id/TextView_show_progress_SpeciesIdentificationDetails"
@@ -108,8 +120,25 @@
             android:layout_height="wrap_content"
             android:textSize="20sp"
             android:layout_gravity="center"
-            android:text="显示进度"
+            android:text="@string/show_progress"
+            android:visibility="gone"
             android:textColor="@color/black"/>
+
+        <TextView
+            android:id="@+id/tv_single_capture_progress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/progress_of_single_collection"
+            android:textSize="16sp"/>
+
+        <!-- 显示总体3分钟进度 -->
+        <TextView
+            android:id="@+id/tv_overall_progress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/overall_progress"
+            android:textSize="16sp"
+            android:layout_marginTop="4dp"/>
 
 
         <LinearLayout
@@ -138,6 +167,8 @@
             android:layout_height="150dp"
             android:layout_gravity="center"
             android:layout_marginTop="16dp"/>
+
+
     </LinearLayout>
 
 </RelativeLayout>

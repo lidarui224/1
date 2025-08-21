@@ -2,7 +2,7 @@
   {
     "level_": 0,
     "message_": "Start JSON generation. Platform version: 24 min SDK version: arm64-v8a",
-    "file_": "E:\\Android\\Android_Project\\WaterMonitor\\opencv453\\libcxx_helper\\CMakeLists.txt",
+    "file_": "D:\\shuizhiAPP\\WaterMonitor_new\\opencv453\\libcxx_helper\\CMakeLists.txt",
     "tag_": "debug|arm64-v8a",
     "diagnosticCode_": 0,
     "memoizedIsInitialized": 1,
@@ -11,12 +11,12 @@
       "fieldsDescending": {}
     },
     "memoizedSize": -1,
-    "memoizedHashCode": 647449732
+    "memoizedHashCode": 1238234579
   },
   {
     "level_": 0,
-    "message_": "JSON \u0027E:\\Android\\Android_Project\\WaterMonitor\\opencv453\\.cxx\\Debug\\63o6s2z6\\arm64-v8a\\android_gradle_build.json\u0027 was up-to-date",
-    "file_": "E:\\Android\\Android_Project\\WaterMonitor\\opencv453\\libcxx_helper\\CMakeLists.txt",
+    "message_": "JSON \u0027D:\\shuizhiAPP\\WaterMonitor_new\\opencv453\\.cxx\\Debug\\63o6s2z6\\arm64-v8a\\android_gradle_build.json\u0027 was up-to-date",
+    "file_": "D:\\shuizhiAPP\\WaterMonitor_new\\opencv453\\libcxx_helper\\CMakeLists.txt",
     "tag_": "debug|arm64-v8a",
     "diagnosticCode_": 0,
     "memoizedIsInitialized": 1,
@@ -25,12 +25,12 @@
       "fieldsDescending": {}
     },
     "memoizedSize": -1,
-    "memoizedHashCode": -34021478
+    "memoizedHashCode": 679890452
   },
   {
     "level_": 0,
     "message_": "JSON generation completed without problems",
-    "file_": "E:\\Android\\Android_Project\\WaterMonitor\\opencv453\\libcxx_helper\\CMakeLists.txt",
+    "file_": "D:\\shuizhiAPP\\WaterMonitor_new\\opencv453\\libcxx_helper\\CMakeLists.txt",
     "tag_": "debug|arm64-v8a",
     "diagnosticCode_": 0,
     "memoizedIsInitialized": 1,
@@ -39,6 +39,6 @@
       "fieldsDescending": {}
     },
     "memoizedSize": -1,
-    "memoizedHashCode": -1305661086
+    "memoizedHashCode": -714876239
   }
 ]

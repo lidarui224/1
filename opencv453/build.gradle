@@ -89,7 +89,7 @@
 //
 
 apply plugin: 'com.android.library'
-
+//apply plugin: 'kotlin-android'
 
 def openCVersionName = "4.5.3"
 def openCVersionCode = ((4 * 100 + 5) * 100 + 3) * 10 + 0
@@ -105,6 +105,9 @@ android {
 
         versionCode openCVersionCode
         versionName openCVersionName
+        ndk {
+            abiFilters 'armeabi-v7a', 'arm64-v8a'
+        }
 
         externalNativeBuild {
             cmake {

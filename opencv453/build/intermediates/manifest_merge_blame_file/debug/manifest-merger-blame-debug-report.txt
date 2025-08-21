@@ -3,6 +3,6 @@
 3    package="org.opencv" >
 4
 5    <uses-sdk android:minSdkVersion="24" />
-5-->E:\Android\Android_Project\WaterMonitor\opencv453\java\AndroidManifest.xml
+5-->D:\shuizhiAPP\WaterMonitor_new\opencv453\java\AndroidManifest.xml
 6
 7</manifest>

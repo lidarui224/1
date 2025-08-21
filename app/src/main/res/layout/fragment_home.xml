@@ -16,7 +16,7 @@
             android:id="@+id/tv_ViewHistory"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="查看历史记录"
+            android:text="@string/view_history"
             android:textSize="20dp"
             android:textColor="@color/black"
             android:layout_alignParentRight="true"
@@ -33,11 +33,13 @@
         android:layout_height="120dp"
         android:layout_gravity="center_horizontal"
         android:background="@drawable/button_selector"
-        android:text="水质检测"
+        android:text="@string/water_quality_testing"
         android:textSize="30dp"
         android:textColor="#ffffff"
-        android:textStyle="bold"
-        android:letterSpacing="0.5" />
+        android:textAllCaps="false"
+        android:textStyle="bold"/>
+<!--        android:letterSpacing="0.5" -->
+
 
 
     <Button
@@ -45,13 +47,14 @@
         android:layout_width="300dp"
         android:layout_height="120dp"
         android:background="@drawable/button_selector"
-        android:text="模型训练"
+        android:text="@string/model_training"
         android:textSize="30dp"
         android:textColor="#ffffff"
+        android:textAllCaps="false"
         android:textStyle="bold"
-        android:letterSpacing="0.5"
         android:layout_gravity="center_horizontal"
         android:layout_marginTop="50dp" />
+<!--    android:letterSpacing="0.5"-->
 
     <Button
         android:id="@+id/btn_SpeciesIdentification"
@@ -59,7 +62,7 @@
         android:layout_width="300dp"
         android:layout_height="120dp"
         android:background="@drawable/button_selector"
-        android:text="样品鉴别"
+        android:text="高指"
         android:textSize="30dp"
         android:textColor="#ffffff"
         android:textStyle="bold"

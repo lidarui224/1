@@ -18,8 +18,9 @@
         android:layout_gravity="center"
         android:layout_marginTop="10dp"
         android:background="@drawable/button_selector"
-        android:text="添加"
+        android:text="@string/add"
         android:textColor="@color/white"
+        android:textAllCaps="false"
         android:textSize="30dp"/>
 
     <Button
@@ -29,7 +30,8 @@
         android:layout_gravity="center"
         android:layout_marginTop="10dp"
         android:background="@drawable/button_selector"
-        android:text="完成录入"
+        android:text="@string/entry_completed"
         android:textColor="@color/white"
+        android:textAllCaps="false"
         android:textSize="30dp"/>
 </LinearLayout>

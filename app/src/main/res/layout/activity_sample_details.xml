@@ -52,7 +52,7 @@
                 android:id="@+id/upload_switch"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="数据上传"
+                android:text="@string/data_upload"
                 android:checked="false"
                 tools:ignore="UseSwitchCompatOrMaterialXml" />
 
@@ -60,7 +60,7 @@
                 android:id="@+id/upload_count_text"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="上传次数: 0"
+                android:text="@string/Number_of_uploads"
                 android:layout_marginStart="8dp" />
         </LinearLayout>
 
@@ -69,7 +69,7 @@
             android:id="@+id/item_info"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Item 信息"
+            android:text="@string/Item_info"
             android:textSize="18sp"
             android:visibility="invisible"/>
 
@@ -86,20 +86,20 @@
                 android:id="@+id/rb_total_phosphorus"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="总磷"
+                android:text="@string/total_phosphorus"
                 android:checked="true"/>
 
             <RadioButton
                 android:id="@+id/rb_ammonia_nitrogen"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="氨氮"/>
+                android:text="@string/ammonia_nitrogen"/>
 
             <RadioButton
                 android:id="@+id/rb_potassium_permanganate"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="高锰酸盐"/>
+                android:text="@string/permanganate"/>
         </RadioGroup>
 
 
@@ -109,7 +109,8 @@
             android:layout_height="wrap_content"
             android:background="@drawable/button_selector"
             android:textColor="@color/white"
-            android:text="预测值"
+            android:text="@string/predict_values"
+            android:textAllCaps="false"
             android:layout_marginTop="16dp"
             android:enabled="false"/>
 
@@ -119,7 +120,8 @@
             android:layout_height="wrap_content"
             android:background="@drawable/button_selector"
             android:textColor="@color/white"
-            android:text="录入监测值"
+            android:text="@string/enter_monitoring_values"
+            android:textAllCaps="false"
             android:layout_marginTop="16dp"
             android:enabled="false"/>
 
@@ -129,7 +131,7 @@
             android:layout_height="wrap_content"
             android:progressDrawable="@drawable/progressbar_style"
             android:layout_gravity="center"
-            android:max="20"
+            android:max="10"
             style="?android:attr/progressBarStyleHorizontal" />
 
         <TextView
@@ -138,7 +140,7 @@
             android:layout_height="wrap_content"
             android:textSize="20sp"
             android:layout_gravity="center"
-            android:text="显示进度"
+            android:text="@string/show_progress"
             android:textColor="@color/black"/>
 
 

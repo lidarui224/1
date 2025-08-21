@@ -26,7 +26,7 @@
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="0.2"
-            android:text="搜索"
+            android:text="@string/search"
             android:textColor="@color/white"
             android:background="@drawable/button_selector" />
     </LinearLayout>
@@ -46,7 +46,7 @@
             android:layout_weight="1"
             android:background="@drawable/button_selector"
             android:textColor="@color/white"
-            android:text="全选" />
+            android:text="@string/all_seceleted" />
 
         <Button
             android:id="@+id/button_create_set"
@@ -55,7 +55,7 @@
             android:layout_weight="1"
             android:background="@drawable/button_selector"
             android:textColor="@color/white"
-            android:text="创建数据集" />
+            android:text="@string/creat_database" />
 
         <Button
             android:id="@+id/button_delete"
@@ -64,7 +64,7 @@
             android:layout_weight="1"
             android:background="@drawable/button_selector"
             android:textColor="@color/white"
-            android:text="删除" />
+            android:text="@string/deletion" />
     </LinearLayout>
 
     <androidx.recyclerview.widget.RecyclerView

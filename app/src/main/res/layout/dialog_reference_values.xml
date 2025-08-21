@@ -15,7 +15,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="总磷含量"
+            android:text="@string/total_phosphorus_content"
             android:textColor="@color/black"
             android:layout_marginEnd="8dp"/>
 
@@ -24,7 +24,7 @@
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:hint="总磷参考值"
+            android:hint="@string/Total_phosphorus_reference"
             android:inputType="numberDecimal"/>
     </LinearLayout>
 
@@ -38,7 +38,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="氨氮含量"
+            android:text="@string/ammonia_nitrogen_content"
             android:textColor="@color/black"
             android:layout_marginEnd="8dp"/>
 
@@ -47,7 +47,7 @@
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:hint="氨氮参考值"
+            android:hint="@string/ammonia_reference_value"
             android:inputType="numberDecimal"/>
     </LinearLayout>
 
@@ -61,7 +61,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="高锰酸盐指数"
+            android:text="@string/PP_content"
             android:textColor="@color/black"
             android:layout_marginEnd="8dp"/>
 

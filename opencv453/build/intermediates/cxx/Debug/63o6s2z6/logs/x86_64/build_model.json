@@ -6,9 +6,9 @@
     "deprecated": false,
     "default": true
   },
-  "cxxBuildFolder": "E:\\Android\\Android_Project\\WaterMonitor\\opencv453\\.cxx\\Debug\\63o6s2z6\\x86_64",
-  "soFolder": "E:\\Android\\Android_Project\\WaterMonitor\\opencv453\\build\\intermediates\\cxx\\Debug\\63o6s2z6\\obj\\x86_64",
-  "soRepublishFolder": "E:\\Android\\Android_Project\\WaterMonitor\\opencv453\\build\\intermediates\\cmake\\debug\\obj\\x86_64",
+  "cxxBuildFolder": "D:\\AndroidPrograms\\WaterMonitor\\opencv453\\.cxx\\Debug\\63o6s2z6\\x86_64",
+  "soFolder": "D:\\AndroidPrograms\\WaterMonitor\\opencv453\\build\\intermediates\\cxx\\Debug\\63o6s2z6\\obj\\x86_64",
+  "soRepublishFolder": "D:\\AndroidPrograms\\WaterMonitor\\opencv453\\build\\intermediates\\cmake\\debug\\obj\\x86_64",
   "abiPlatformVersion": 24,
   "cmake": {
     "effectiveConfiguration": {
@@ -36,15 +36,15 @@
     "implicitBuildTargetSet": [],
     "cmakeSettingsConfiguration": "android-gradle-plugin-predetermined-name",
     "module": {
-      "cxxFolder": "E:\\Android\\Android_Project\\WaterMonitor\\opencv453\\.cxx",
-      "intermediatesBaseFolder": "E:\\Android\\Android_Project\\WaterMonitor\\opencv453\\build\\intermediates",
-      "intermediatesFolder": "E:\\Android\\Android_Project\\WaterMonitor\\opencv453\\build\\intermediates\\cxx",
+      "cxxFolder": "D:\\AndroidPrograms\\WaterMonitor\\opencv453\\.cxx",
+      "intermediatesBaseFolder": "D:\\AndroidPrograms\\WaterMonitor\\opencv453\\build\\intermediates",
+      "intermediatesFolder": "D:\\AndroidPrograms\\WaterMonitor\\opencv453\\build\\intermediates\\cxx",
       "gradleModulePathName": ":opencv453",
-      "moduleRootFolder": "E:\\Android\\Android_Project\\WaterMonitor\\opencv453",
-      "moduleBuildFile": "E:\\Android\\Android_Project\\WaterMonitor\\opencv453\\build.gradle",
-      "makeFile": "E:\\Android\\Android_Project\\WaterMonitor\\opencv453\\libcxx_helper\\CMakeLists.txt",
+      "moduleRootFolder": "D:\\AndroidPrograms\\WaterMonitor\\opencv453",
+      "moduleBuildFile": "D:\\AndroidPrograms\\WaterMonitor\\opencv453\\build.gradle",
+      "makeFile": "D:\\AndroidPrograms\\WaterMonitor\\opencv453\\libcxx_helper\\CMakeLists.txt",
       "buildSystem": "CMAKE",
-      "ndkFolder": "E:\\Android\\Android_SDK\\ndk\\23.1.7779620",
+      "ndkFolder": "D:\\AndroidSDK\\ndk\\23.1.7779620",
       "ndkVersion": "23.1.7779620",
       "ndkSupportedAbiList": [
         "ARMEABI_V7A",
@@ -108,32 +108,32 @@
           "default": true
         }
       ],
-      "cmakeToolchainFile": "E:\\Android\\Android_SDK\\ndk\\23.1.7779620\\build\\cmake\\android.toolchain.cmake",
+      "cmakeToolchainFile": "D:\\AndroidSDK\\ndk\\23.1.7779620\\build\\cmake\\android.toolchain.cmake",
       "cmake": {
         "isValidCmakeAvailable": true,
-        "cmakeExe": "E:\\Android\\Android_SDK\\cmake\\3.22.1\\bin\\cmake.exe",
+        "cmakeExe": "D:\\AndroidSDK\\cmake\\3.22.1\\bin\\cmake.exe",
         "minimumCmakeVersion": "3.22.1"
       },
       "stlSharedObjectMap": {
         "LIBCXX_SHARED": {
-          "ARMEABI_V7A": "E:\\Android\\Android_SDK\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\sysroot\\usr\\lib\\arm-linux-androideabi\\libc++_shared.so",
-          "ARM64_V8A": "E:\\Android\\Android_SDK\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\sysroot\\usr\\lib\\aarch64-linux-android\\libc++_shared.so",
-          "X86": "E:\\Android\\Android_SDK\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\sysroot\\usr\\lib\\i686-linux-android\\libc++_shared.so",
-          "X86_64": "E:\\Android\\Android_SDK\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\sysroot\\usr\\lib\\x86_64-linux-android\\libc++_shared.so"
+          "ARMEABI_V7A": "D:\\AndroidSDK\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\sysroot\\usr\\lib\\arm-linux-androideabi\\libc++_shared.so",
+          "ARM64_V8A": "D:\\AndroidSDK\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\sysroot\\usr\\lib\\aarch64-linux-android\\libc++_shared.so",
+          "X86": "D:\\AndroidSDK\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\sysroot\\usr\\lib\\i686-linux-android\\libc++_shared.so",
+          "X86_64": "D:\\AndroidSDK\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\sysroot\\usr\\lib\\x86_64-linux-android\\libc++_shared.so"
         },
         "LIBCXX_STATIC": {},
         "NONE": {},
         "SYSTEM": {}
       },
       "project": {
-        "rootBuildGradleFolder": "E:\\Android\\Android_Project\\WaterMonitor",
-        "sdkFolder": "E:\\Android\\Android_SDK",
+        "rootBuildGradleFolder": "D:\\AndroidPrograms\\WaterMonitor",
+        "sdkFolder": "D:\\AndroidSDK",
         "isBuildOnlyTargetAbiEnabled": true,
         "isCmakeBuildCohabitationEnabled": false,
         "isPrefabEnabled": false
       },
       "outputOptions": [],
-      "ninjaExe": "E:\\Android\\Android_SDK\\cmake\\3.22.1\\bin\\ninja.exe"
+      "ninjaExe": "D:\\AndroidSDK\\cmake\\3.22.1\\bin\\ninja.exe"
     },
     "prefabClassPaths": [],
     "prefabPackages": [],
@@ -144,29 +144,29 @@
   "buildSettings": {
     "environmentVariables": []
   },
-  "prefabFolder": "E:\\Android\\Android_Project\\WaterMonitor\\opencv453\\.cxx\\Debug\\63o6s2z6\\prefab\\x86_64",
+  "prefabFolder": "D:\\AndroidPrograms\\WaterMonitor\\opencv453\\.cxx\\Debug\\63o6s2z6\\prefab\\x86_64",
   "isActiveAbi": true,
   "fullConfigurationHash": "63o6s2z6h102c1x1f4b5qv3a2v563t5n5v3s6hvy3n38415c1q2w586115c",
   "fullConfigurationHashKey": "# Values used to calculate the hash in this folder name.\n# Should not depend on the absolute path of the project itself.\n#   - AGP: 7.4.2.\n#   - $NDK is the path to NDK 23.1.7779620.\n#   - $PROJECT is the path to the parent folder of the root Gradle build file.\n#   - $ABI is the ABI to be built with. The specific value doesn\u0027t contribute to the value of the hash.\n#   - $HASH is the hash value computed from this text.\n#   - $CMAKE is the path to CMake 3.22.1.\n#   - $NINJA is the path to Ninja.\n-H$PROJECT/opencv453/libcxx_helper\n-DCMAKE_SYSTEM_NAME\u003dAndroid\n-DCMAKE_EXPORT_COMPILE_COMMANDS\u003dON\n-DCMAKE_SYSTEM_VERSION\u003d24\n-DANDROID_PLATFORM\u003dandroid-24\n-DANDROID_ABI\u003d$ABI\n-DCMAKE_ANDROID_ARCH_ABI\u003d$ABI\n-DANDROID_NDK\u003d$NDK\n-DCMAKE_ANDROID_NDK\u003d$NDK\n-DCMAKE_TOOLCHAIN_FILE\u003d$NDK/build/cmake/android.toolchain.cmake\n-DCMAKE_MAKE_PROGRAM\u003d$NINJA\n-DCMAKE_LIBRARY_OUTPUT_DIRECTORY\u003d$PROJECT/opencv453/build/intermediates/cxx/Debug/$HASH/obj/$ABI\n-DCMAKE_RUNTIME_OUTPUT_DIRECTORY\u003d$PROJECT/opencv453/build/intermediates/cxx/Debug/$HASH/obj/$ABI\n-DCMAKE_BUILD_TYPE\u003dDebug\n-B$PROJECT/opencv453/.cxx/Debug/$HASH/$ABI\n-GNinja\n-DANDROID_STL\u003dc++_shared",
   "configurationArguments": [
-    "-HE:\\Android\\Android_Project\\WaterMonitor\\opencv453\\libcxx_helper",
+    "-HD:\\AndroidPrograms\\WaterMonitor\\opencv453\\libcxx_helper",
     "-DCMAKE_SYSTEM_NAME\u003dAndroid",
     "-DCMAKE_EXPORT_COMPILE_COMMANDS\u003dON",
     "-DCMAKE_SYSTEM_VERSION\u003d24",
     "-DANDROID_PLATFORM\u003dandroid-24",
     "-DANDROID_ABI\u003dx86_64",
     "-DCMAKE_ANDROID_ARCH_ABI\u003dx86_64",
-    "-DANDROID_NDK\u003dE:\\Android\\Android_SDK\\ndk\\23.1.7779620",
-    "-DCMAKE_ANDROID_NDK\u003dE:\\Android\\Android_SDK\\ndk\\23.1.7779620",
-    "-DCMAKE_TOOLCHAIN_FILE\u003dE:\\Android\\Android_SDK\\ndk\\23.1.7779620\\build\\cmake\\android.toolchain.cmake",
-    "-DCMAKE_MAKE_PROGRAM\u003dE:\\Android\\Android_SDK\\cmake\\3.22.1\\bin\\ninja.exe",
-    "-DCMAKE_LIBRARY_OUTPUT_DIRECTORY\u003dE:\\Android\\Android_Project\\WaterMonitor\\opencv453\\build\\intermediates\\cxx\\Debug\\63o6s2z6\\obj\\x86_64",
-    "-DCMAKE_RUNTIME_OUTPUT_DIRECTORY\u003dE:\\Android\\Android_Project\\WaterMonitor\\opencv453\\build\\intermediates\\cxx\\Debug\\63o6s2z6\\obj\\x86_64",
+    "-DANDROID_NDK\u003dD:\\AndroidSDK\\ndk\\23.1.7779620",
+    "-DCMAKE_ANDROID_NDK\u003dD:\\AndroidSDK\\ndk\\23.1.7779620",
+    "-DCMAKE_TOOLCHAIN_FILE\u003dD:\\AndroidSDK\\ndk\\23.1.7779620\\build\\cmake\\android.toolchain.cmake",
+    "-DCMAKE_MAKE_PROGRAM\u003dD:\\AndroidSDK\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-DCMAKE_LIBRARY_OUTPUT_DIRECTORY\u003dD:\\AndroidPrograms\\WaterMonitor\\opencv453\\build\\intermediates\\cxx\\Debug\\63o6s2z6\\obj\\x86_64",
+    "-DCMAKE_RUNTIME_OUTPUT_DIRECTORY\u003dD:\\AndroidPrograms\\WaterMonitor\\opencv453\\build\\intermediates\\cxx\\Debug\\63o6s2z6\\obj\\x86_64",
     "-DCMAKE_BUILD_TYPE\u003dDebug",
-    "-BE:\\Android\\Android_Project\\WaterMonitor\\opencv453\\.cxx\\Debug\\63o6s2z6\\x86_64",
+    "-BD:\\AndroidPrograms\\WaterMonitor\\opencv453\\.cxx\\Debug\\63o6s2z6\\x86_64",
     "-GNinja",
     "-DANDROID_STL\u003dc++_shared"
   ],
-  "stlLibraryFile": "E:\\Android\\Android_SDK\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\sysroot\\usr\\lib\\x86_64-linux-android\\libc++_shared.so",
-  "intermediatesParentFolder": "E:\\Android\\Android_Project\\WaterMonitor\\opencv453\\build\\intermediates\\cxx\\Debug\\63o6s2z6"
+  "stlLibraryFile": "D:\\AndroidSDK\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\sysroot\\usr\\lib\\x86_64-linux-android\\libc++_shared.so",
+  "intermediatesParentFolder": "D:\\AndroidPrograms\\WaterMonitor\\opencv453\\build\\intermediates\\cxx\\Debug\\63o6s2z6"
 }

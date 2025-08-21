@@ -12,7 +12,7 @@
         android:gravity="center"
         android:textSize="20sp"
         android:textColor="@color/black"
-        android:text="样品鉴别"/>
+        android:text="@string/sample_identification"/>
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -32,7 +32,7 @@
                 android:layout_centerInParent="true"
                 android:layout_gravity="center" />
 
-            <com.example.watermonitor.OverlayView
+            <com.example.watermonitor_new.OverlayView
                 android:id="@+id/newTest_overlayView"
                 android:layout_width="200dp"
                 android:layout_height="200dp"
@@ -48,7 +48,7 @@
         android:layout_height="wrap_content"
         android:progressDrawable="@drawable/progressbar_style"
         android:layout_gravity="center"
-        android:max="20"
+        android:max="10"
         style="?android:attr/progressBarStyleHorizontal" />
 
     <TextView
@@ -57,7 +57,7 @@
         android:layout_height="wrap_content"
         android:textSize="20sp"
         android:layout_gravity="center"
-        android:text="显示进度"
+        android:text="@string/show_progress"
         android:textColor="@color/black" />
 
     <LinearLayout
@@ -80,7 +80,7 @@
             android:id="@+id/btn_SampleDetect_startDetect_SpeciesIdentification"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="开始鉴别"
+            android:text="@string/begin_identification"
             android:textSize="30dp"
             android:textColor="@color/white"
             android:layout_marginTop="10dp"
@@ -94,7 +94,7 @@
             android:layout_width="wrap_content"
             android:layout_marginTop="10dp"
             android:layout_height="wrap_content"
-            android:text="导出数据"
+            android:text="@string/export_data"
             android:visibility="gone"
             android:layout_gravity="center"/>
 

@@ -19,7 +19,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginLeft="20dp"
-            android:text="开启真实的世界"
+            android:text="@string/open_the_real_world"
             android:textSize="25dp"
             android:layout_marginTop="50dp"
             android:textStyle="bold"/>
@@ -40,11 +40,11 @@
             android:layout_height="wrap_content"
             android:background="@drawable/button"
             android:layout_weight="1"
-            android:text="登陆"
+            android:text="@string/log_in"
             android:textSize="30dp"
             android:textColor="@color/white"
-            android:textStyle="bold"
-            android:letterSpacing="0.5">
+            android:textStyle="bold">
+<!--            android:letterSpacing="0.5"-->
         </Button>
 
 
@@ -55,11 +55,10 @@
             android:background="@drawable/button_selector"
             android:layout_weight="1"
             style="?android:attr/borderlessButtonStyle"
-            android:text="注册"
+            android:text="@string/sign_up"
             android:textSize="30dp"
             android:textColor="#999999"
-            android:textStyle="bold"
-            android:letterSpacing="0.5"/>
+            android:textStyle="bold" />
     </LinearLayout>
 
     <View
@@ -82,9 +81,9 @@
             android:drawableLeft="@drawable/youxiang"
             android:inputType="phone"
             android:drawablePadding="10dp"
-            android:hint="请输入邮箱号"
-            android:letterSpacing="0.15"
+            android:hint="@string/please_enter_your_e_mail_number"
             android:textSize="20sp" />
+<!--        android:letterSpacing="0.15"-->
 
     </LinearLayout>
 
@@ -100,21 +99,21 @@
             android:layout_height="80dp"
             android:drawableLeft="@drawable/key"
             android:drawablePadding="10dp"
-            android:hint="请输入密码"
+            android:hint="@string/please_enter_the_password"
             android:inputType="numberPassword"
-            android:letterSpacing="0.15"
             android:textSize="20sp" />
+<!--        android:letterSpacing="0.15"-->
 
-        <TextView
-            android:id="@+id/forget_pwd"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_alignParentEnd="true"
-            android:gravity="center_vertical"
-            android:hint="忘记密码？"
-            android:textColorHint="@color/black"
-            android:textSize="20sp"
-            android:textStyle="bold" />
+<!--        <TextView-->
+<!--            android:id="@+id/forget_pwd"-->
+<!--            android:layout_width="130dp"-->
+<!--            android:layout_height="80dp"-->
+<!--            android:layout_alignParentEnd="true"-->
+<!--            android:gravity="center_vertical"-->
+<!--            android:hint="@string/forgotten_password"-->
+<!--            android:textColorHint="@color/black"-->
+<!--            android:textSize="15sp"-->
+<!--            android:textStyle="bold" />-->
 
     </RelativeLayout>
 
@@ -130,7 +129,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:background="@drawable/button"
-            android:text="登 陆"
+            android:text="@string/log_in"
             android:textColor="#999999"
             android:textSize="25sp"
             android:textStyle="bold" />
@@ -151,7 +150,7 @@
             android:gravity="center_horizontal"
             android:paddingLeft="15dp"
             android:paddingRight="15dp"
-            android:text="微信登陆"
+            android:text="@string/WeChat_Login"
             android:textColor="#C0C0C0"
             android:textStyle="bold" />
 
@@ -167,7 +166,7 @@
             android:id="@+id/rbtn_agree"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="我同意"
+            android:text="@string/I_agree_with"
             android:textColor="#CCCCCC"
             android:textStyle="bold"
             tools:ignore="TouchTargetSizeCheck" />
@@ -175,21 +174,21 @@
             android:id="@+id/text_ServiceAgreement"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="《用户服务协议》"
+            android:text="@string/User_Service_Agreement"
             android:textColor="#3399FF"
             android:textStyle="bold"/>
         <TextView
             android:id="@+id/t2"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="和"
+            android:text="@string/and"
             android:textColor="#CCCCCC"
             android:textStyle="bold"/>
         <TextView
             android:id="@+id/text_Privacy"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="《隐私条款》"
+            android:text="@string/Privacy_Policy"
             android:textColor="#3399FF"
             android:textStyle="bold"/>
     </LinearLayout>
